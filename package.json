@@ -1,6 +1,7 @@
 {
   "name": "answer-paper-mcp",
   "version": "0.1.0",
+  "license": "MIT",
   "private": true,
   "description": "MCP App: a blank ink answer paper. Questions stay in chat; the sheet is for handwriting.",
   "type": "module",

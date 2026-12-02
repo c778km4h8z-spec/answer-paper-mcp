@@ -3,7 +3,6 @@
   "name": "answer-paper-mcp",
   "main": "src/worker.ts",
   "compatibility_date": "2026-10-28",
-  "account_id": "YOUR_CLOUDFLARE_ACCOUNT_ID",
   // Public workers.dev URL, same account as foldscape and studywam. No custom domain.
   "workers_dev": true,
   "upload_source_maps": true,

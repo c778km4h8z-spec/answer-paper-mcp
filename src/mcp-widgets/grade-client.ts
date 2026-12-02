@@ -6,7 +6,7 @@ const DEFAULT_TIMEOUT_MS = 10_000;
 /**
  * Grade hook meant to match a studywam `src/mcp-widgets` bridge.
  *
- * https://github.com/c778km4h8z-spec/studywam was not readable from this
+ * The private studywam repository was not readable from this
  * environment (GitHub 404), so the POST body follows the two public ink
  * handoffs instead: Petroglyphs sends `image` (base64 PNG) and PassPaper
  * sends the stroke list. No credentials are read or sent.

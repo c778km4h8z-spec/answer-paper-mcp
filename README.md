@@ -12,7 +12,7 @@ Ink marks follow [Bin-H-17/passpaper](https://github.com/Bin-H-17/passpaper) (MI
 
 [openninoor/noteful-mcp](https://github.com/openninoor/noteful-mcp) (MIT) is the reason the agent receives a page image of the handwriting. This repo does not read or write Noteful notebooks, does not use the `.noteful` container, and does not connect to the Noteful iOS or Mac app.
 
-[c778km4h8z-spec/studywam](https://github.com/c778km4h8z-spec/studywam) `src/mcp-widgets/` was the intended grade bridge. That repository returned 404 here, so `src/mcp-widgets/grade-client.ts` is a placeholder POST in the PassPaper + Petroglyphs shape. Point `STUDYWAM_GRADE_URL` at studywam when that hook exists.
+The private studywam repository `src/mcp-widgets/` was the intended grade bridge. That repository returned 404 here, so `src/mcp-widgets/grade-client.ts` is a placeholder POST in the PassPaper + Petroglyphs shape. Point `STUDYWAM_GRADE_URL` at studywam when that hook exists.
 
 ## Product rules
 
